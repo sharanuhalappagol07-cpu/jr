@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification App - Design System</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&family=Merriweather:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="layout-container">
+
+    <!-- TOP NAVIGATION BAR -->
+    <header class="top-nav">
+      <div class="nav-brand">
+        Job Notification App
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="/dashboard" class="nav-link" data-route>Dashboard</a>
+        <a href="/saved" class="nav-link" data-route>Saved</a>
+        <a href="/digest" class="nav-link" data-route>Digest</a>
+        <a href="/settings" class="nav-link" data-route>Settings</a>
+        <a href="/proof" class="nav-link" data-route>Proof</a>
+      </nav>
+    </header>
+
+    <!-- CLIENT-SIDE ROUTER VIEW -->
+    <div id="router-view" style="display: flex; flex-direction: column; flex: 1;">
+      <!-- Dynamically injected by app.js -->
+    </div>
+
+    <!-- PROOF FOOTER -->
+    <footer class="proof-footer">
+      <div class="checklist-item checked">UI Built</div>
+      <div class="checklist-item checked">Router Added</div>
+      <div class="checklist-item">Logic Working</div>
+      <div class="checklist-item">Test Passed</div>
+      <div class="checklist-item">Deployed</div>
+    </footer>
+
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
